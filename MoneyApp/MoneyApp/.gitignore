@@ -1,0 +1,127 @@
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Dd]ebug-*
+[Rr]elease-*
+bld/
+[Bb]uild/
+[Bb]uilds/
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+[Ll]og/
+[Ll]ogs/
+
+# User-specific files
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# Build results of an ATL project
+[Dd]ebugPS/
+[Rr]eleasePS/
+lib/
+
+# Visual C++ cache files
+ipch/
+*.aps
+*.ncb
+*.opendb
+*.opensdf
+*.sdf
+*.cachefile
+*.VC.db
+*.VC.VC.opendb
+
+# Visual Studio profiler
+*.psess
+*.vsp
+*.vspx
+*.sap
+
+# Visual Studio coverage results
+*.coverage
+*.coveragexml
+
+# MSTest test Results
+[Tt]est[Rr]esults/
+[Bb]uild[Ll]og.*
+
+# NUnit
+*.VisualState.xml
+TestResult.xml
+nunit-*.xml
+
+# Build Results of a C++ project
+*.o
+*.obj
+*.lib
+*.dll
+*.exp
+*.iobj
+*.ipdb
+*.pdb
+*.mft
+*.res
+*.tmp
+*.tmp_proj
+*_wpftmp.csproj
+*.log
+*.vspscc
+*.vssscc
+.builds
+*.pidb
+*.svclog
+*.scc
+
+# Chutzpah Test files
+_Chutzpah*
+
+# Visual C++ component extensions
+*.targets
+*.props
+
+# ASP.NET Core
+[Oo]bj/
+
+# NuGet Packages
+*.nupkg
+# The packages folder can be ignored in most cases, but not for local nuget feeds
+#packages/
+
+# Thumbs.db
+Thumbs.db
+
+# Backup files
+*.bak
+*.tmp
+
+# SQLite
+*.db
+*.db-shm
+*.db-wal
+
+# Environment specific settings
+.env
+appsettings.*.json
+appsettings.Development.json
+appsettings.Production.json
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE
+.vs/
+.vscode/
